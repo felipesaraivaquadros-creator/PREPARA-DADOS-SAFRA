@@ -1,0 +1,6 @@
+{
+  "name": "Preparador de Dados Painel Safra",
+  "description": "Aplicativo para importação, tratamento, mapeamento automático e exportação de dados de safra do MS Gestor para o Painel Safra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
